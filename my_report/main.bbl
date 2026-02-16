@@ -1,0 +1,308 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{Barata2015Industry40}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ca9e648e3a6f3f507737e09589edafc3}{%
+           family={Barata},
+           familyi={B\bibinitperiod},
+           given={João},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4a73dc549288f9d59aaafe72fe20994f}{%
+           family={Camarinha-Matos},
+           familyi={C\bibinithyphendelim M\bibinitperiod},
+           given={Luis\bibnamedelima M.},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{a164c4ad847c8baafff55187dedee838}
+      \strng{fullhash}{a164c4ad847c8baafff55187dedee838}
+      \strng{fullhashraw}{a164c4ad847c8baafff55187dedee838}
+      \strng{bibnamehash}{a164c4ad847c8baafff55187dedee838}
+      \strng{authorbibnamehash}{a164c4ad847c8baafff55187dedee838}
+      \strng{authornamehash}{a164c4ad847c8baafff55187dedee838}
+      \strng{authorfullhash}{a164c4ad847c8baafff55187dedee838}
+      \strng{authorfullhashraw}{a164c4ad847c8baafff55187dedee838}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Studies in Computational Intelligence}
+      \field{title}{Towards an Industry 4.0 Platform}
+      \field{volume}{576}
+      \field{year}{2015}
+      \field{pages}{145\bibrangedash 156}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/978-3-662-45016-8
+      \endverb
+    \endentry
+    \entry{BertollinoIndustry50}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=4c6773fc8546552e239a8c184f355bbe}{%
+           family={Bertollini},
+           familyi={B\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{fullhash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{fullhashraw}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{bibnamehash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{authorbibnamehash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{authornamehash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{authorfullhash}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \strng{authorfullhashraw}{7adc5f6d74f20cd6b3159a0dc6c8fb6b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of IEOM}
+      \field{title}{Industry 5.0: A Human-Centric Perspective on Manufacturing}
+      \field{year}{2021}
+    \endentry
+    \entry{Hochreiter1997LSTM}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=41b31e29fb2bdbf9f5c9c1b0d5b3e815}{%
+           family={Hochreiter},
+           familyi={H\bibinitperiod},
+           given={Sepp},
+           giveni={S\bibinitperiod}}}%
+        {{hash=288bdbcfe1b91ad7484d7a24f74f99ed}{%
+           family={Schmidhuber},
+           familyi={S\bibinitperiod},
+           given={Jürgen},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{fullhash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{fullhashraw}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{bibnamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{authorbibnamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{authornamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{authorfullhash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \strng{authorfullhashraw}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Neural Computation}
+      \field{number}{8}
+      \field{title}{Long Short-Term Memory}
+      \field{volume}{9}
+      \field{year}{1997}
+      \field{pages}{1735\bibrangedash 1780}
+      \range{pages}{46}
+      \verb{doi}
+      \verb 10.1162/neco.1997.9.8.1735
+      \endverb
+    \endentry
+    \entry{ISO52900}{standard}{}{}
+      \list{organization}{2}{%
+        {International Organization for Standardization / American Society for Testing}%
+        {Materials}%
+      }
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{title}{ISO/ASTM 52900:2021 Additive Manufacturing -- General Principles and Overview}
+      \field{year}{2021}
+    \endentry
+    \entry{Kramer2018RoboticAM}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=446606a2413290c53fa4ebcfb3a1bf32}{%
+           family={Kramer},
+           familyi={K\bibinitperiod},
+           given={T.\bibnamedelimi R.},
+           giveni={T\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{fullhash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{fullhashraw}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{bibnamehash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{authorbibnamehash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{authornamehash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{authorfullhash}{3d4028fd087e858a3e10bb6c83356e81}
+      \strng{authorfullhashraw}{3d4028fd087e858a3e10bb6c83356e81}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Robotics and Computer-Integrated Manufacturing}
+      \field{title}{Robotic 3D Printing: Extending the Boundaries of Additive Manufacturing}
+      \field{volume}{52}
+      \field{year}{2018}
+      \field{pages}{66\bibrangedash 83}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/j.rcim.2017.12.001
+      \endverb
+    \endentry
+    \entry{Lee2015CyberPhysical}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=c075930309683dcb89b313a1cda1661f}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod}}}%
+        {{hash=4ead9b3b03c37b5191e1781827cb5168}{%
+           family={Bagheri},
+           familyi={B\bibinitperiod},
+           given={Behrad},
+           giveni={B\bibinitperiod}}}%
+        {{hash=1dc71f08d33ae02a68659975e801d3db}{%
+           family={Kao},
+           familyi={K\bibinitperiod},
+           given={Hung-An},
+           giveni={H\bibinithyphendelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{fullhash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{fullhashraw}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{bibnamehash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{authorbibnamehash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{authornamehash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{authorfullhash}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \strng{authorfullhashraw}{b2467eb5fb97cec2d6f14ab0ffb46136}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Manufacturing Letters}
+      \field{title}{A Cyber-Physical Systems Architecture for Industry 4.0-Based Manufacturing Systems}
+      \field{volume}{3}
+      \field{year}{2015}
+      \field{pages}{18\bibrangedash 23}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.mfglet.2014.12.001
+      \endverb
+    \endentry
+    \entry{Liu2008IsolationForests}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=231b376c1eeea575643f44deb86338c4}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Fei\bibnamedelima Tony},
+           giveni={F\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=9bc17f24d02724c02d418a27dfea50bb}{%
+           family={Ting},
+           familyi={T\bibinitperiod},
+           given={Kai\bibnamedelima Ming},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=6b1a37e820a730061851a81dcca2d154}{%
+           family={Zhou},
+           familyi={Z\bibinitperiod},
+           given={Zhi-Hua},
+           giveni={Z\bibinithyphendelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{fullhash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{fullhashraw}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{bibnamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorbibnamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authornamehash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorfullhash}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \strng{authorfullhashraw}{b38d2601a5a1a63e9c41ca76b68a2df4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Knowledge and Data Engineering}
+      \field{number}{8}
+      \field{title}{Isolation Forest}
+      \field{volume}{24}
+      \field{year}{2012}
+      \field{pages}{1474\bibrangedash 1488}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1109/TKDE.2011.239
+      \endverb
+    \endentry
+    \entry{Turner2014ReviewFDM}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8b269812b208dbd50b432617e9a55d3d}{%
+           family={Turner},
+           familyi={T\bibinitperiod},
+           given={B.\bibnamedelimi N.},
+           giveni={B\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=7bea12334c3834f385ac39131d52301a}{%
+           family={Gold},
+           familyi={G\bibinitperiod},
+           given={S.\bibnamedelimi A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{fullhash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{fullhashraw}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{bibnamehash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{authorbibnamehash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{authornamehash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{authorfullhash}{96a317bf25781c162dbd7a319fa956d9}
+      \strng{authorfullhashraw}{96a317bf25781c162dbd7a319fa956d9}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Rapid Prototyping Journal}
+      \field{number}{2}
+      \field{title}{A Review of Melt Extrusion Additive Manufacturing Processes: I. Process Design and Modeling}
+      \field{volume}{21}
+      \field{year}{2014}
+      \field{pages}{250\bibrangedash 261}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1108/RPJ-01-2014-0011
+      \endverb
+    \endentry
+    \entry{Verl2020RoboticAdditive}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{hash=58620efe20578d73bd6e280ddb43001a}{%
+           family={Verl},
+           familyi={V\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc801563da7a6f101e432118d7811195}
+      \strng{fullhash}{fc801563da7a6f101e432118d7811195}
+      \strng{fullhashraw}{fc801563da7a6f101e432118d7811195}
+      \strng{bibnamehash}{fc801563da7a6f101e432118d7811195}
+      \strng{authorbibnamehash}{fc801563da7a6f101e432118d7811195}
+      \strng{authornamehash}{fc801563da7a6f101e432118d7811195}
+      \strng{authorfullhash}{fc801563da7a6f101e432118d7811195}
+      \strng{authorfullhashraw}{fc801563da7a6f101e432118d7811195}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of IEEE International Conference on Robotics and Automation (ICRA)}
+      \field{title}{Robotic Additive Manufacturing: A Multi-Faceted Perspective}
+      \field{year}{2020}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

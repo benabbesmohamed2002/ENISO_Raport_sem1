@@ -1,0 +1,154 @@
+% ============================================================================
+% CHAPTER 1: STATE OF THE ART & LITERATURE REVIEW
+% ============================================================================
+
+\section{Introduction}
+
+This chapter provides a comprehensive review of the technological landscape surrounding robotic additive manufacturing, with particular emphasis on KUKA robot systems, polymer extrusion physics, and intelligent process monitoring. The literature review establishes the scientific foundation for the project, identifies research gaps, and positions the contribution of this work within the broader context of Industry 4.0 and 5.0 manufacturing systems.
+
+\section{Additive Manufacturing: Fundamentals and Evolution}
+
+\subsection{Definition and Principles}
+
+Additive Manufacturing (AM) is defined by ISO/ASTM 52900 as the process of joining materials to make parts from 3D model data, layer by layer, as opposed to subtractive manufacturing methodologies \cite{ISO52900}. The key advantage of AM lies in its ability to:
+
+\begin{itemize}
+    \item Create complex geometries with minimal material waste
+    \item Eliminate tooling requirements for each part variant
+    \item Enable rapid design iteration and customization
+    \item Support on-demand production and just-in-time supply chains
+\end{itemize}
+
+\subsection{Extrusion-Based Additive Manufacturing (FDM/FFF)}
+
+Fused Deposition Modeling (FDM) and Fused Filament Fabrication (FFF) represent the most widely adopted AM technologies for polymer printing. In these processes:
+
+\begin{enumerate}
+    \item A thermoplastic filament is heated above its glass transition temperature ($T_g$)
+    \item The molten polymer is extruded through a heated nozzle onto a build substrate
+    \item Successive layers are deposited in programmed patterns, bonding to preceding layers through thermal adhesion
+    \item The part cools and solidifies as it is exposed to ambient temperatures
+\end{enumerate}
+
+Key process parameters include:
+
+\begin{itemize}
+    \item \textbf{Nozzle Temperature ($T_n$):} Typically 200--250°C for PLA, 230--250°C for PETG, 240--260°C for ABS
+    \item \textbf{Bed Temperature ($T_b$):} 20--100°C depending on material
+    \item \textbf{Extrusion Rate ($Q$):} Volumetric flow rate in mm$^3$/s
+    \item \textbf{Layer Height ($h_l$):} Thickness of each deposited layer, typically 0.1--0.4 mm
+    \item \textbf{Print Speed ($v_p$):} Nozzle travel velocity, typically 30--100 mm/s
+\end{itemize}
+
+\subsection{Limitations of Conventional 3D Printers}
+
+Despite their widespread adoption, conventional 3D printer systems exhibit critical limitations:
+
+\begin{table}[h]
+    \centering
+    \caption{Limitations of Conventional 3D Printers vs. KUKA-Based Systems}
+    \label{tab:printer_comparison}
+    \begin{tabular}{|l|c|c|}
+        \hline
+        \textbf{Characteristic} & \textbf{Conventional Printer} & \textbf{KUKA Robot} \\
+        \hline
+        Build Platform & 200--400 mm & 2,500--4,000 mm (workspace diameter) \\
+        Maximum Part Dimension & 300--500 mm & 1,500--3,000 mm \\
+        Positioning Accuracy & ±0.1--0.2 mm & ±0.03--0.05 mm \\
+        Motion Speed & 30--100 mm/s & Up to 2,000 mm/s \\
+        Degrees of Freedom & 3 (XYZ) & 6 (XYZ + rotation) \\
+        Material Flexibility & Limited (4--8 types) & High (10+ compatible types) \\
+        Industrial Integration & Standalone & Seamless (IoT, Industry 4.0) \\
+        Cost per Unit Volume & High (small batches) & Lower (amortized) \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Industrial Robots in Manufacturing}
+
+\subsection{KUKA Robot Systems: Overview and Capabilities}
+
+KUKA AG, a leading German manufacturer of industrial robots, produces a range of collaborative and industrial robotic systems. The KUKA KR series is particularly well-suited for precision manufacturing tasks. For this project, the \textbf{KUKA KR 10 R1100 sixx} serves as the reference model:
+
+\subsubsection{Specifications of KUKA KR 10 R1100 sixx}
+
+\begin{itemize}
+    \item \textbf{Payload:} 10 kg (suitable for lightweight extruder assemblies)
+    \item \textbf{Reach:} 1,100 mm (allows substantial workspace)
+    \item \textbf{Positioning Accuracy:} ±0.03 mm (repeatability), ±0.05 mm (absolute accuracy)
+    \item \textbf{Joint Velocities:} Up to 2.0 m/s (translational equivalent)
+    \item \textbf{Degrees of Freedom:} 6 (full spatial positioning and orientation)
+    \item \textbf{Control System:} KUKA KRC (KUKA Robot Controller), programmed in KRL or Java
+    \item \textbf{Safety Features:} Collaborative operation, force-limiting, integrated safety protocols
+\end{itemize}
+
+\subsection{Inverse Kinematics and Motion Planning}
+
+A critical challenge in robotic 3D printing is the translation of Cartesian (XYZ) tool paths into joint-space trajectories. The 6-DOF KUKA system exhibits:
+
+\begin{enumerate}
+    \item \textbf{Redundancy:} Multiple joint configurations can achieve the same end-effector pose, requiring optimization to select the best solution.
+    
+    \item \textbf{Singularities:} Certain configurations result in loss of control authority in specific directions. These must be avoided during trajectory planning.
+    
+    \item \textbf{Workspace Constraints:} Joint limits and mechanical constraints restrict the reachable workspace to an asymmetric volume.
+\end{enumerate}
+
+Advanced trajectory planning algorithms (e.g., RRT-Connect, probabilistic roadmaps) must be employed to generate collision-free, smooth trajectories while maintaining process constraints.
+
+\subsection{Integration with Digital Ecosystems}
+
+Modern KUKA systems integrate seamlessly with:
+
+\begin{itemize}
+    \item \textbf{CAD/CAM Software:} Direct import of part geometries and tool paths
+    \item \textbf{Real-time Operating Systems:} Kernel-level determinism for synchronized motion control
+    \item \textbf{IoT and Cloud Platforms:} Remote monitoring, predictive maintenance, and data analytics
+    \item \textbf{Simulation Environments:} KUKA|Sim, RoboDK, and other digital twins for offline programming
+\end{itemize}
+
+\section{Polymer Materials for Extrusion-Based Additive Manufacturing}
+
+\subsection{Material Categories and Properties}
+
+This project addresses multiple polymer types, each with distinct thermal, mechanical, and chemical properties:
+
+\begin{table}[h]
+    \centering
+    \caption{Polymer Materials for Robotic 3D Printing}
+    \label{tab:polymer_materials}
+    \begin{tabular}{|l|c|c|c|c|}
+        \hline
+        \textbf{Material} & \textbf{$T_g$ (°C)} & \textbf{Nozzle (°C)} & \textbf{Bed (°C)} & \textbf{Strength} \\
+        \hline
+        PLA & 60--65 & 200--220 & 20--50 & Moderate \\
+        PETG & 80--90 & 230--250 & 50--80 & High \\
+        ABS & 100--110 & 240--260 & 80--100 & Very High \\
+        TPU (Flexible) & 60--70 & 220--240 & 20--40 & Low (elastic) \\
+        Nylon (PA6) & 47 & 250--270 & 50--80 & Very High \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Process Parameter Adaptation for Multi-Material Printing}
+
+Successful robotic 3D printing requires dynamic adjustment of extrusion parameters based on material type. Key relationships include:
+
+\begin{equation}
+    Q(t) = k_Q \cdot v_p(t) \cdot h_l \cdot w_l
+    \label{eq:flow_rate}
+\end{equation}
+
+where $Q(t)$ is volumetric flow rate, $v_p(t)$ is print speed, $h_l$ is layer height, $w_l$ is line width, and $k_Q$ is the material-dependent flow factor.
+
+\section{Artificial Intelligence for Process Monitoring}
+
+Non-visual anomaly detection using process sensor signals (motor current, heater power, joint torques, acceleration) offers advantages over vision-based monitoring for large-scale robotic AM: reduced computational cost, robustness to environmental variations, and direct real-time access to process signals. Literature identifies three effective approaches: unsupervised learning (detecting anomalies without labeled data), supervised classification (training on labeled datasets), and recurrent neural networks (capturing temporal dependencies in sensor streams). This project combines unsupervised screening (Isolation Forest) with supervised temporal classification (LSTM) in a novel two-stage pipeline.
+
+\section{Research Gaps and Project Contribution}
+
+While substantial research exists in individual domains, the integration of trajectory planning, multi-material polymer AM, and AI monitoring for industrial-scale robotic printing remains underexplored. No existing study combines all three in a single system. This project addresses these gaps through integrated systems design, multi-material simulation, non-visual AI monitoring, and industrial-scale validation.
+
+\section{Conclusion}
+
+The state-of-the-art review reveals significant potential in robotic 3D printing for medium-to-large-scale manufacturing. This project directly contributes to closing research gaps through a simulation-based integrated system.

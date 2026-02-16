@@ -1,0 +1,74 @@
+% ============================================================================
+% PREAMBLE.TEX - Common packages and custom commands
+% ============================================================================
+
+% Margins and page layout
+\usepackage[margin=1in]{geometry}
+
+% Language support
+\usepackage[english]{babel}
+
+% Graphics and figures
+\usepackage{graphicx}
+\usepackage{svg}
+\usepackage{float}
+
+% Tables
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+
+% Mathematics
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% Colors
+\usepackage{xcolor}
+
+% Captions and sub-figures
+\usepackage{subcaption}
+\usepackage[font=small, labelfont=bf]{caption}
+
+% Code listings
+\usepackage{listings}
+\lstset{
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    numbers=left,
+    numberstyle=\tiny,
+    tabsize=4
+}
+
+% Line spacing
+\usepackage{setspace}
+\onehalfspacing
+
+% Quoting (recommended by biblatex)
+\usepackage{csquotes}
+
+% Bibliography
+\usepackage{biblatex}
+\addbibresource{bibliography.bib}
+
+% Hyperlinks and PDF features
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+% Headers and footers
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\setlength{\headheight}{15pt}
+\chead{Intelligent KUKA Machining Cell for Additive Manufacturing}
+\cfoot{\thepage}
+
+% Custom commands
+\newcommand{\TODO}[1]{\textcolor{red}{TODO: #1}}

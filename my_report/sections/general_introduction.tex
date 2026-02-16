@@ -1,0 +1,72 @@
+% ============================================================================
+% GENERAL INTRODUCTION (INTRODUCTION GENERALE)
+% ============================================================================
+
+\section*{General Introduction}
+\addcontentsline{toc}{section}{General Introduction}
+
+\subsection*{1. Industrial Context and Motivation}
+
+\subsubsection*{1.1 Context of Additive Manufacturing in Industry 4.0}
+
+The landscape of modern manufacturing has undergone a fundamental transformation driven by the integration of digital technologies, automation, and data-driven decision-making---principles collectively known as Industry 4.0. Within this paradigm, additive manufacturing (AM) has emerged as a disruptive technology revolutionizing production workflows and product customization \cite{Barata2015Industry40}.
+
+Conventional AM systems, particularly Fused Deposition Modeling (FDM), have proven effective for rapid prototyping but are inherently constrained by limited build platforms (200--400~mm), slow printing speeds, and restricted material compatibility. These limitations create a critical gap---the inability to efficiently produce large, complex structures in industrial settings.
+
+\subsubsection*{1.2 The KUKA Robot as a Platform for Industrial-Scale AM}
+
+KUKA Industrial Robots present a compelling solution to overcome these limitations. With workspace dimensions 10--20 times larger than conventional printers, positioning accuracy of $\pm$0.03~mm, 6-DOF motion capability, and native Industry 4.0 compatibility, KUKA robots enable production of medium-to-large-scale components (500--1,500~mm). This project addresses the pressing need for scalable, intelligent AM solutions for sectors such as aerospace, automotive, and custom manufacturing.
+
+\subsubsection*{1.3 Personal and Professional Motivation}
+
+As engineering students specializing in advanced mechanics and digital manufacturing, this project represents a convergence of our academic training and industry-relevant innovation. The challenge of translating 3D printing workflows into robotic motion commands, coupled with intelligent process monitoring, develops key competencies in systems engineering, software development, data science, and industrial application. This project aligns with Industry 5.0's emphasis on human-centric manufacturing and sustainability.
+
+\subsection*{2. Problem Statement and Project Objectives}
+
+\subsubsection*{2.1 Problem Statement}
+
+\textbf{Central Challenge:} How can we effectively leverage industrial robots (specifically KUKA systems) as platforms for medium-to-large-scale additive manufacturing while ensuring quality, precision, and adaptive process control?
+
+This challenge encompasses four sub-problems: (1)~\textit{Trajectory generation} --- converting Cartesian G-code into 6-DOF joint-space trajectories with singularity avoidance; (2)~\textit{Process parameter adaptation} --- dynamically adjusting extrusion parameters across materials; (3)~\textit{Quality assurance} --- developing non-visual monitoring strategies based on process sensor signals; and (4)~\textit{Simulation and validation} --- comprehensive modeling before hardware deployment.
+
+\subsubsection*{2.2 Project Objectives}
+
+\textbf{Primary Objectives:}
+\begin{enumerate}
+    \item \textbf{G-Code to Robot Trajectory Converter:} Parse standard G-code and generate KUKA-compatible robot commands with workspace and singularity management.
+    \item \textbf{Multi-Material Extrusion Process Model:} Physics-based simulation of filament feed dynamics, nozzle thermodynamics, layer adhesion, and cooling for PLA, PETG, ABS, TPU, and Nylon.
+    \item \textbf{AI-Based Non-Visual Anomaly Detection:} Machine learning models leveraging process sensor data to detect nozzle clogs, temperature deviations, trajectory errors, and adhesion failures.
+\end{enumerate}
+
+\textbf{Secondary Objectives:} Validate through simulation benchmarks, develop design guidelines for large-scale AM, assess economic feasibility, and provide a roadmap for physical deployment.
+
+\subsubsection*{2.3 Alignment with Learning Outcomes}
+
+This project develops competencies in analysis (robotic kinematics, process physics, data-driven monitoring), design (novel software architectures), implementation (MATLAB and Python prototypes), and evaluation (simulation benchmarks and comparative analysis).
+
+\subsection*{3. Industry 5.0 Positioning}
+
+Industry 5.0 represents an evolution beyond Industry 4.0, prioritizing human welfare, sustainability, and resilience \cite{BertollinoIndustry50}. This project embodies key Industry 5.0 principles: (1)~\textit{Human-centricity} --- AI monitoring reduces operator burden, enabling focus on higher-value tasks; (2)~\textit{Sustainability} --- additive manufacturing reduces material waste, and optimized trajectories lower energy consumption; (3)~\textit{Resilience} --- modular architecture supports adaptation to new materials, robot platforms, and quality standards. Chapters~6 through~8 provide detailed Industry 5.0 impact, economic, and management assessments.
+
+\subsection*{4. Report Organization}
+
+This report is organized as follows:
+
+\begin{itemize}
+    \item \textbf{Chapter 1 -- State of the Art \& Literature Review:} Comprehensive review of robotic additive manufacturing, KUKA robot systems, polymer extrusion physics, and AI-based process monitoring, with identification of research gaps.
+    
+    \item \textbf{Chapter 2 -- Needs Analysis \& Specifications:} Detailed requirements specification, functional and non-functional requirements, use-case analysis, and system architecture design.
+    
+    \item \textbf{Chapter 3 -- Global Solution Architecture:} Positioning within the Industry 4.0 framework, including RAMI~4.0 mapping, Cyber-Physical System architecture, Digital Twin concept, and data flow design.
+    
+    \item \textbf{Chapter 4 -- Design \& Development of the Solution:} Technical design of trajectory planning algorithm, extrusion process simulation model, and AI monitoring system, with algorithms and implementation details.
+    
+    \item \textbf{Chapter 5 -- Validation, Tests \& Results:} Simulation results across benchmark geometries, performance metrics, comparative analysis, critical discussion, and limitations.
+    
+    \item \textbf{Chapter 6 -- Industry 5.0 Impact \& Sustainability:} Human, environmental, and societal impact analysis, and alignment with UN Sustainable Development Goals.
+    
+    \item \textbf{Chapter 7 -- Economic Analysis \& Industrial Viability:} Cost analysis, return on investment, market positioning, and industrial scalability assessment.
+    
+    \item \textbf{Chapter 8 -- Project Management \& Team Organization:} Methodology, planning, risk management, and team role distribution.
+\end{itemize}
+

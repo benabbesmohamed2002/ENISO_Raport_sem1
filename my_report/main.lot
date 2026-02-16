@@ -1,0 +1,49 @@
+\babel@toc {english}{}\relax 
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Limitations of Conventional 3D Printers vs. KUKA-Based Systems}}{5}{table.caption.16}%
+\contentsline {table}{\numberline {1.2}{\ignorespaces Polymer Materials for Robotic 3D Printing}}{7}{table.caption.18}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Stakeholder analysis and expectations}}{10}{table.caption.19}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Functional requirements -- Trajectory planning module}}{10}{table.caption.20}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Functional requirements -- Extrusion simulation module}}{11}{table.caption.21}%
+\contentsline {table}{\numberline {2.4}{\ignorespaces Functional requirements -- AI monitoring module}}{11}{table.caption.22}%
+\contentsline {table}{\numberline {2.5}{\ignorespaces Non-functional requirements}}{12}{table.caption.23}%
+\contentsline {table}{\numberline {2.6}{\ignorespaces Detailed use-case description -- UC-03}}{13}{table.caption.24}%
+\contentsline {table}{\numberline {2.7}{\ignorespaces Consolidated technical specifications}}{14}{table.caption.25}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Communication protocols and interfaces}}{16}{table.caption.26}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Data classification and management strategy}}{17}{table.caption.27}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Mapping of the KUKA AM Cell to RAMI 4.0 layers}}{19}{table.caption.29}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Mapping to the 5C CPS architecture model}}{20}{table.caption.30}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces DH parameters for KUKA KR 10 R1100 sixx}}{23}{table.caption.31}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Material property database for process simulation}}{26}{table.caption.36}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Benchmark test cases for trajectory validation}}{31}{table.caption.40}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Inverse kinematics solver performance}}{32}{table.caption.41}%
+\contentsline {table}{\numberline {5.3}{\ignorespaces Nozzle temperature stabilization results}}{32}{table.caption.42}%
+\contentsline {table}{\numberline {5.4}{\ignorespaces Flow rate validation: simulated vs. theoretical (PLA, $h_l = 0.3$~mm, $w_l = 0.4$~mm)}}{33}{table.caption.43}%
+\contentsline {table}{\numberline {5.5}{\ignorespaces Inter-layer adhesion: bonding degree $D_b$ at standard conditions}}{33}{table.caption.44}%
+\contentsline {table}{\numberline {5.6}{\ignorespaces Synthetic dataset composition for anomaly detection evaluation}}{34}{table.caption.45}%
+\contentsline {table}{\numberline {5.7}{\ignorespaces End-to-end two-stage anomaly detection performance}}{35}{table.caption.46}%
+\contentsline {table}{\numberline {5.8}{\ignorespaces Performance comparison: KUKA-based AM vs. conventional FDM vs. related work}}{35}{table.caption.47}%
+\contentsline {table}{\numberline {5.9}{\ignorespaces Requirements verification matrix}}{36}{table.caption.48}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Material efficiency comparison: AM vs. subtractive manufacturing}}{40}{table.caption.49}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Alignment with UN Sustainable Development Goals}}{42}{table.caption.50}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Capital expenditure comparison: Conventional FDM vs. KUKA AM Cell}}{44}{table.caption.51}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Annual operating cost comparison (estimated)}}{45}{table.caption.52}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Quantified industrial gains from KUKA-based AM}}{45}{table.caption.53}%
+\contentsline {table}{\numberline {7.4}{\ignorespaces ROI sensitivity to key parameters}}{46}{table.caption.54}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {8.1}{\ignorespaces Project management and development tools}}{49}{table.caption.55}%
+\contentsline {table}{\numberline {8.2}{\ignorespaces Work breakdown structure}}{49}{table.caption.56}%
+\contentsline {table}{\numberline {8.3}{\ignorespaces Simplified project timeline (15-week semester)}}{49}{table.caption.57}%
+\contentsline {table}{\numberline {8.4}{\ignorespaces Risk register and mitigation strategies}}{50}{table.caption.58}%
+\contentsline {table}{\numberline {8.5}{\ignorespaces Team role distribution}}{51}{table.caption.59}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {A.1}{\ignorespaces KUKA KR 10 R1100 sixx complete specifications}}{56}{table.caption.71}%
+\contentsline {table}{\numberline {A.2}{\ignorespaces DH parameters for KUKA KR 10 R1100 sixx}}{57}{table.caption.72}%
+\contentsline {table}{\numberline {A.3}{\ignorespaces Complete polymer material properties database}}{57}{table.caption.73}%
+\contentsline {table}{\numberline {A.4}{\ignorespaces Complete feature set for AI anomaly detection (Chapter~4)}}{58}{table.caption.74}%

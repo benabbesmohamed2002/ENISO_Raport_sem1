@@ -1,0 +1,247 @@
+% ============================================================================
+% CHAPTER 2: NEEDS ANALYSIS & SPECIFICATIONS
+% ============================================================================
+
+\section{Introduction}
+
+This chapter presents a systematic needs analysis and specifications for the Intelligent KUKA Machining Cell for Additive Manufacturing. Following a structured Systems Engineering approach, we identify the functional and non-functional requirements of the system, define use cases, establish the overall system architecture, and derive technical specifications that will guide the design and implementation phases. The analysis ensures that the proposed solution addresses the identified research gaps while remaining technically feasible within the scope of this semester project.
+
+\section{Project Scope and Stakeholder Analysis}
+
+\subsection{Project Scope Definition}
+
+The scope of this project encompasses the development of a simulation-based intelligent manufacturing cell that integrates three core subsystems:
+
+\begin{enumerate}
+    \item \textbf{G-Code to Robot Trajectory Conversion Module:} Software capable of parsing standard G-code output from conventional slicing tools and generating KUKA-compatible robot trajectories.
+    \item \textbf{Multi-Material Extrusion Process Simulation:} A physics-based model simulating the extrusion process for multiple polymer types (PLA, PETG, ABS, TPU, Nylon).
+    \item \textbf{AI-Based Non-Visual Anomaly Detection System:} Machine learning models leveraging process sensor data for real-time quality monitoring.
+\end{enumerate}
+
+\textbf{Exclusions:} Physical hardware deployment, real-time robot control, and production-grade software development are outside the current project scope.
+
+\subsection{Stakeholder Identification}
+
+Table~\ref{tab:stakeholders} identifies the key stakeholders and their expectations.
+
+\begin{table}[H]
+    \centering
+    \caption{Stakeholder analysis and expectations}
+    \label{tab:stakeholders}
+    \begin{tabular}{|l|l|p{6cm}|}
+        \hline
+        \textbf{Stakeholder} & \textbf{Role} & \textbf{Key Expectations} \\
+        \hline
+        Academic Supervisor & Project coordinator & Scientific rigor, methodology compliance, deliverable quality \\
+        \hline
+        Students (Team) & Developers & Learning outcomes, competency development, feasibility \\
+        \hline
+        ENISo / University & Institution & Academic standards, innovation, publishable results \\
+        \hline
+        Industry Partners & Potential adopters & Scalability, cost-effectiveness, practical applicability \\
+        \hline
+        End Users (Operators) & Future operators & Usability, safety, reliability of the system \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Functional Requirements}
+
+Functional requirements define \textit{what} the system must do. They are organized by subsystem and prioritized using the MoSCoW method (Must, Should, Could, Won't).
+
+\subsection{G-Code Parsing and Trajectory Planning Module}
+
+\begin{table}[H]
+    \centering
+    \caption{Functional requirements -- Trajectory planning module}
+    \label{tab:fr_trajectory}
+    \begin{tabular}{|l|p{7.5cm}|l|}
+        \hline
+        \textbf{ID} & \textbf{Requirement} & \textbf{Priority} \\
+        \hline
+        FR-T01 & Parse standard G-code files (G0, G1, G28, M104, M109 commands) & Must \\
+        \hline
+        FR-T02 & Convert Cartesian tool paths to KUKA 6-DOF joint-space trajectories via inverse kinematics & Must \\
+        \hline
+        FR-T03 & Detect and avoid kinematic singularities during trajectory generation & Must \\
+        \hline
+        FR-T04 & Verify that all generated trajectories remain within the KUKA KR~10 R1100 workspace & Must \\
+        \hline
+        FR-T05 & Generate smooth, continuous motion profiles minimizing jerk and acceleration discontinuities & Should \\
+        \hline
+        FR-T06 & Support layer-by-layer trajectory visualization in 3D & Should \\
+        \hline
+        FR-T07 & Export trajectories in KRL (KUKA Robot Language) format & Could \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Multi-Material Extrusion Process Simulation}
+
+\begin{table}[H]
+    \centering
+    \caption{Functional requirements -- Extrusion simulation module}
+    \label{tab:fr_extrusion}
+    \begin{tabular}{|l|p{7.5cm}|l|}
+        \hline
+        \textbf{ID} & \textbf{Requirement} & \textbf{Priority} \\
+        \hline
+        FR-E01 & Model filament feed dynamics including feed rate, back-pressure, and nozzle flow & Must \\
+        \hline
+        FR-E02 & Simulate nozzle temperature profiles and heat transfer to the deposited material & Must \\
+        \hline
+        FR-E03 & Support material-specific parameter sets for PLA, PETG, ABS, TPU, and Nylon & Must \\
+        \hline
+        FR-E04 & Calculate volumetric flow rate $Q(t) = k_Q \cdot v_p(t) \cdot h_l \cdot w_l$ with material-dependent $k_Q$ & Must \\
+        \hline
+        FR-E05 & Model layer adhesion and inter-layer bonding as a function of temperature and cooling rate & Should \\
+        \hline
+        FR-E06 & Simulate cooling kinetics and residual stress build-up & Could \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{AI-Based Anomaly Detection System}
+
+\begin{table}[H]
+    \centering
+    \caption{Functional requirements -- AI monitoring module}
+    \label{tab:fr_ai}
+    \begin{tabular}{|l|p{7.5cm}|l|}
+        \hline
+        \textbf{ID} & \textbf{Requirement} & \textbf{Priority} \\
+        \hline
+        FR-A01 & Ingest simulated sensor streams (motor current, heater power, joint torques, accelerations) & Must \\
+        \hline
+        FR-A02 & Detect anomalies such as nozzle clogs, temperature deviations, and trajectory errors & Must \\
+        \hline
+        FR-A03 & Operate in real-time with detection latency $\leq$ 500~ms per inference cycle & Should \\
+        \hline
+        FR-A04 & Achieve anomaly detection accuracy $\geq$ 90\% on synthetic test datasets & Should \\
+        \hline
+        FR-A05 & Support both unsupervised (Isolation Forest) and supervised (LSTM) detection modes & Should \\
+        \hline
+        FR-A06 & Generate anomaly reports with classification, timestamp, and severity level & Could \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Non-Functional Requirements}
+
+Non-functional requirements define \textit{how well} the system must perform. They address quality attributes critical to the system's success.
+
+\begin{table}[H]
+    \centering
+    \caption{Non-functional requirements}
+    \label{tab:nfr}
+    \begin{tabular}{|l|l|p{7cm}|}
+        \hline
+        \textbf{ID} & \textbf{Category} & \textbf{Requirement} \\
+        \hline
+        NFR-01 & Performance & Trajectory computation for a 1,000-line G-code file $\leq$ 30~seconds \\
+        \hline
+        NFR-02 & Accuracy & Trajectory positioning error $\leq$ 0.1~mm relative to ideal path \\
+        \hline
+        NFR-03 & Modularity & Each subsystem must be independently testable and replaceable \\
+        \hline
+        NFR-04 & Portability & Software must run on standard hardware (Windows/Linux, 8~GB RAM minimum) \\
+        \hline
+        NFR-05 & Maintainability & Code must follow PEP~8 (Python) and MATLAB coding standards with documentation \\
+        \hline
+        NFR-06 & Scalability & Architecture must support future addition of new robot models and materials \\
+        \hline
+        NFR-07 & Usability & Clear command-line or GUI interface for parameter input and result visualization \\
+        \hline
+        NFR-08 & Reliability & Simulation must produce reproducible results across identical input conditions \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Use-Case Analysis}
+
+\subsection{Primary Use Cases}
+
+The system supports nine primary use cases organized around three actors: the \textit{Operator} (UC-01 through UC-07: import G-code, select material, run trajectory generation, visualize trajectories, launch extrusion simulation, monitor anomaly detection, export robot program), the \textit{Slicing Software} (UC-08: provide G-code), and the \textit{KUKA Controller} (UC-09: receive trajectory commands).
+
+\subsection{Use-Case Description: UC-03 -- Run Trajectory Generation}
+
+\begin{table}[H]
+    \centering
+    \caption{Detailed use-case description -- UC-03}
+    \label{tab:uc03}
+    \begin{tabular}{|l|p{9cm}|}
+        \hline
+        \textbf{Use Case} & UC-03: Run Trajectory Generation \\
+        \hline
+        \textbf{Actor} & Operator \\
+        \hline
+        \textbf{Precondition} & G-code file imported (UC-01); material selected (UC-02) \\
+        \hline
+        \textbf{Main Flow} & 
+        1. System parses G-code and extracts tool path coordinates \newline
+        2. Inverse kinematics solver computes joint configurations \newline
+        3. Singularity checker validates all configurations \newline
+        4. Motion planner generates smooth trajectory \newline
+        5. System displays trajectory summary and statistics \\
+        \hline
+        \textbf{Alternative Flow} & 
+        3a. Singularity detected $\rightarrow$ system re-plans with alternative joint configuration \newline
+        3b. Workspace violation $\rightarrow$ system alerts operator \\
+        \hline
+        \textbf{Postcondition} & Validated trajectory stored; ready for visualization (UC-04) or export (UC-07) \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{System Architecture}
+
+\subsection{Overall Architecture Overview}
+
+The system follows a modular, three-tier architecture: \textit{Input Layer} (G-code, material database, robot configuration), \textit{Processing Layer} (Module~1: G-code Parser \& Trajectory Planner; Module~2: Extrusion Process Simulator; Module~3: AI Anomaly Detection Engine), and \textit{Output Layer} (3D visualization, process reports, anomaly dashboard). This design promotes separation of concerns, independent testing, and future extensibility. The detailed I4.0-compliant architecture, including communication protocols, data management, and RAMI~4.0 mapping, is presented in Chapter~3.
+
+\subsection{Module Interactions and Data Flow}
+
+The three modules interact through a sequential data pipeline: the slicer provides G-code to Module~1, which outputs joint trajectories and velocities to Module~2. Module~2 generates simulated sensor data (motor currents, heater power, temperatures, flow rates), which feeds into Module~3 for anomaly detection. The detailed communication protocols and data management architecture are presented in Chapter~3.
+
+\subsection{Technology Stack}
+
+The system is implemented using MATLAB and Python: trajectory planning employs the Robotics Toolbox, NumPy, and SciPy; extrusion simulation uses NumPy and Matplotlib; AI detection leverages Scikit-learn and TensorFlow/Keras; and visualization uses Matplotlib and Plotly. RoboDK serves as the simulation platform.
+
+\section{Technical Specifications Summary}
+
+Table~\ref{tab:specs_summary} consolidates the key technical specifications derived from the requirements analysis.
+
+\begin{table}[H]
+    \centering
+    \caption{Consolidated technical specifications}
+    \label{tab:specs_summary}
+    \begin{tabular}{|l|p{8.5cm}|}
+        \hline
+        \textbf{Parameter} & \textbf{Specification} \\
+        \hline
+        Reference Robot & KUKA KR 10 R1100 sixx (6-DOF, 10~kg payload, 1,100~mm reach) \\
+        \hline
+        Target Part Scale & Medium to large: 500~mm to 1,500~mm \\
+        \hline
+        Supported Materials & PLA, PETG, ABS, TPU, Nylon (PA6) \\
+        \hline
+        Nozzle Temperature Range & 200--270°C (material-dependent) \\
+        \hline
+        Layer Height Range & 0.1--0.8~mm (adjustable per material) \\
+        \hline
+        Print Speed Range & 30--150~mm/s (robot velocity-dependent) \\
+        \hline
+        Trajectory Accuracy & $\leq$ 0.1~mm positioning error \\
+        \hline
+        Anomaly Detection Accuracy & $\geq$ 90\% on synthetic datasets \\
+        \hline
+        Detection Latency & $\leq$ 500~ms per inference cycle \\
+        \hline
+        Supported G-code Commands & G0, G1, G28, G92, M104, M109, M82, M84 \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Conclusion}
+
+This chapter established the complete requirements framework for the Intelligent KUKA Machining Cell. Through systematic analysis, we identified 19 functional requirements across three modules, 8 non-functional quality attributes, and 9 primary use cases. The proposed three-tier modular architecture ensures separation of concerns and independent testability. The technical specifications provide concrete, measurable targets that will guide the design and implementation in the next chapter. The MoSCoW prioritization ensures that critical features are addressed first, while optional enhancements remain clearly defined for future development.

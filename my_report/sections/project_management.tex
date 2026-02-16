@@ -1,0 +1,154 @@
+% ============================================================================
+% CHAPTER 8: PROJECT MANAGEMENT & TEAM ORGANIZATION
+% ============================================================================
+
+\section{Introduction}
+
+This chapter describes the project management methodology, planning, risk management, and team organization adopted throughout the semester project. Effective project management was essential to coordinate the development of three interconnected technical modules within the time constraints of a single semester, while ensuring alignment with academic objectives and deliverable quality.
+
+\section{Methodology Adopted}
+
+\subsection{Hybrid Approach: V-Model with Agile Iterations}
+
+The project adopted a hybrid methodology combining the structured V-Model with Agile iterative principles:
+
+\begin{itemize}
+    \item \textbf{V-Model Structure:} The overall project followed the V-model's sequential phases --- Requirements (Chapter~2), Architecture (Chapter~3), Design \& Development (Chapter~4), and Validation (Chapter~5) --- ensuring traceability from requirements to test results.
+    
+    \item \textbf{Agile Iterations:} Within each phase, two-week sprints were used for iterative development and review. Each sprint included planning, development, testing, and retrospective activities.
+    
+    \item \textbf{Design Thinking Integration:} The initial problem definition and solution ideation phases incorporated Design Thinking principles (empathize, define, ideate, prototype, test) to ensure human-centric design decisions.
+\end{itemize}
+
+\subsection{Development Tools}
+
+\begin{table}[H]
+    \centering
+    \caption{Project management and development tools}
+    \label{tab:tools}
+    \begin{tabular}{|l|l|l|}
+        \hline
+        \textbf{Function} & \textbf{Tool} & \textbf{Purpose} \\
+        \hline
+        Version control & Git / GitHub & Code management, collaboration \\
+        Task tracking & Trello / Notion & Sprint planning, task assignment \\
+        Documentation & \LaTeX{} / Overleaf & Report writing, version tracking \\
+        Communication & Microsoft Teams & Daily coordination, file sharing \\
+        Simulation & MATLAB / Python & Algorithm development, testing \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Project Planning}
+
+\subsection{Work Breakdown Structure}
+
+The project was decomposed into five major work packages (WP):
+
+\begin{table}[H]
+    \centering
+    \caption{Work breakdown structure}
+    \label{tab:wbs}
+    \begin{tabular}{|l|l|c|c|}
+        \hline
+        \textbf{WP} & \textbf{Description} & \textbf{Duration} & \textbf{Weight} \\
+        \hline
+        WP1 & Literature review \& state of the art & Weeks 1--3 & 15\% \\
+        WP2 & Requirements \& architecture & Weeks 3--5 & 15\% \\
+        WP3 & Design \& development (3 modules) & Weeks 5--11 & 35\% \\
+        WP4 & Validation, testing \& analysis & Weeks 11--13 & 20\% \\
+        WP5 & Report writing \& defense preparation & Weeks 13--15 & 15\% \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Gantt Chart Summary}
+
+Table~\ref{tab:gantt} presents a simplified Gantt chart of the project timeline across the 15-week semester.
+
+\begin{table}[H]
+    \centering
+    \caption{Simplified project timeline (15-week semester)}
+    \label{tab:gantt}
+    \begin{tabular}{|l|c|c|c|c|c|}
+        \hline
+        \textbf{Activity} & \textbf{W1--3} & \textbf{W3--5} & \textbf{W5--9} & \textbf{W9--13} & \textbf{W13--15} \\
+        \hline
+        Literature review & $\blacksquare$ & & & & \\
+        Requirements analysis & & $\blacksquare$ & & & \\
+        Module 1: Trajectory & & & $\blacksquare$ & & \\
+        Module 2: Extrusion & & & $\blacksquare$ & & \\
+        Module 3: AI Detection & & & $\blacksquare$ & $\blacksquare$ & \\
+        Integration \& testing & & & & $\blacksquare$ & \\
+        Validation \& analysis & & & & $\blacksquare$ & \\
+        Report writing & & $\blacksquare$ & $\blacksquare$ & $\blacksquare$ & $\blacksquare$ \\
+        Defense preparation & & & & & $\blacksquare$ \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Key Milestones}
+
+Eight milestones were defined: M1~-- Literature review (Week~3); M2~-- Requirements finalized (Week~5); M3~-- Trajectory planner functional (Week~8); M4~-- Extrusion simulator functional (Week~9); M5~-- AI detector validated (Week~11); M6~-- System integration complete (Week~13); M7~-- Report submitted (Week~14); M8~-- Defense (Week~15). All milestones were achieved on schedule.
+
+\section{Risk Management}
+
+\subsection{Risk Identification and Mitigation}
+
+Table~\ref{tab:risks} presents the major risks identified at project initiation and the mitigation strategies adopted.
+
+\begin{table}[H]
+    \centering
+    \caption{Risk register and mitigation strategies}
+    \label{tab:risks}
+    \begin{tabular}{|l|c|c|p{5cm}|}
+        \hline
+        \textbf{Risk} & \textbf{Prob.} & \textbf{Impact} & \textbf{Mitigation} \\
+        \hline
+        IK solver convergence failure & Medium & High & Damped least-squares with fallback perturbation strategy \\
+        \hline
+        Insufficient AI training data & Medium & High & Synthetic data generation from physics-based simulator \\
+        \hline
+        Integration conflicts between modules & Medium & Medium & Standardized data interfaces defined in architecture phase \\
+        \hline
+        Time overrun on Module~3 (AI) & High & Medium & Prioritize Isolation Forest (simpler), LSTM as stretch goal \\
+        \hline
+        Computational resource limitations & Low & Medium & Cloud computing fallback; optimized algorithms \\
+        \hline
+        Scope creep & Medium & Medium & Strict MoSCoW prioritization; ``Won't'' items clearly excluded \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Risk Outcomes}
+
+All identified risks were successfully managed. The IK solver achieved 99.82\% convergence, synthetic data generation provided 10,000 training samples, standardized interfaces prevented integration conflicts, and both Isolation Forest and LSTM were implemented within schedule.
+
+\section{Team Organization}
+
+\subsection{Role Distribution}
+
+The project team comprised two members with complementary skill sets:
+
+\begin{table}[H]
+    \centering
+    \caption{Team role distribution}
+    \label{tab:roles}
+    \begin{tabular}{|l|l|p{6.5cm}|}
+        \hline
+        \textbf{Member} & \textbf{Primary Role} & \textbf{Responsibilities} \\
+        \hline
+        Mohamed BENABBES & Systems \& AI Lead & Module~1 (trajectory planner), Module~3 (AI detection), system architecture, MATLAB development \\
+        \hline
+        Chayma CHTIWI & Process \& Analysis Lead & Module~2 (extrusion simulator), validation testing, economic analysis, report coordination \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Collaboration Model}
+
+The team maintained bi-weekly progress reviews with the academic supervisor (Dr.\ Moncef GHISS), supplemented by daily coordination via Microsoft Teams and mutual code review. Mohamed led robotics/kinematics and AI/ML development, while Chayma led materials/process engineering and technical writing coordination, ensuring complementary coverage of all project aspects.
+
+\section{Conclusion}
+
+The hybrid V-Model/Agile methodology provided the right balance between structured engineering phases and iterative flexibility. The 15-week timeline was successfully managed through clear milestones, proactive risk mitigation, and complementary team roles. All eight milestones were achieved within schedule, and all six identified risks were effectively mitigated. The project management approach ensured that the technical complexity of three interconnected modules was handled within academic time constraints while maintaining deliverable quality.

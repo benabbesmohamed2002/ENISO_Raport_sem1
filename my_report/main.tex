@@ -1,0 +1,184 @@
+% ============================================================================
+% MAIN.TEX - Main document file
+% ============================================================================
+
+\documentclass[12pt, a4paper]{report}
+\input{preamble.tex}
+
+\begin{document}
+
+% ============================================================================
+% Title Page
+% ============================================================================
+
+\begin{titlepage}
+    \centering
+    \vspace*{-0.5cm}
+
+    % --- University & School name at top ---
+    {\large \textbf{University of Sousse}}\\[0.1cm]
+    {\large \textbf{National Engineering School of Sousse (ENISo)}}\\[0.4cm]
+
+    % --- ENISo institutional logo (centered) ---
+    \includegraphics[width=0.25\textwidth]{figures/Logo_ENISo__Tunisie.png}\\[0.3cm]
+
+    % --- Department name below logo ---
+    {\large \textbf{Department of Advanced Mechanics}}\\[0.35cm]
+
+    % --- Logo row: I4DE (left) + Dept Mechanics (right, slightly smaller) ---
+    \begin{minipage}{0.4\textwidth}
+        \centering
+        \includegraphics[width=0.65\textwidth]{figures/I4DE_logo.png}
+    \end{minipage}%
+    \hfill
+    \begin{minipage}{0.4\textwidth}
+        \centering
+        \includegraphics[width=0.55\textwidth]{figures/departement_mechanique_image.png}
+    \end{minipage}\\[0.5cm]
+
+    % --- Report type ---
+    {\Large \textbf{Semester Project Report -- Master I4DE}}\\[0.7cm]
+
+    % --- Title ---
+    {\large \textbf{TITLE:}}\\[0.25cm]
+    {\LARGE \textbf{Intelligent KUKA Machining Cell for Additive Manufacturing}}\\[0.25cm]
+    {\Large \textit{A Simulation-Based Approach}}\\[0.7cm]
+
+    % --- Defense date ---
+    \textbf{Defended on:} XX/02/2026\\[0.5cm]
+
+    % --- Prepared by (centered) ---
+    \textbf{Prepared by:}\\[0.2cm]
+    Mr.\ Mohamed BENABBES, ENISo\\[0.1cm]
+    Ms.\ Chayma CHTIWI, ENISo\\[0.6cm]
+
+    % --- Supervised by ---
+    \textbf{Supervised by:}\\[0.2cm]
+    Dr.\ Moncef GHISS, ENISo\\
+
+    \vfill
+
+\end{titlepage}
+
+% ============================================================================
+% Front Matter (Roman page numbering)
+% ============================================================================
+\pagenumbering{roman}
+
+% ============================================================================
+% Abstract
+% ============================================================================
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+
+This semester project presents the design, simulation, and validation of an Intelligent KUKA Machining Cell for Additive Manufacturing, developed within the Industry 4.0 and 5.0 frameworks. The proposed system leverages the KUKA KR~10 R1100 sixx industrial robot (6-DOF, 10~kg payload, 1,100~mm reach) as a platform for medium-to-large-scale polymer 3D printing, overcoming the workspace limitations of conventional FDM printers.
+
+Three interconnected modules were developed: (1)~a G-code-to-robot trajectory converter employing damped least-squares inverse kinematics with singularity avoidance and cubic spline smoothing, achieving mean positioning errors of 0.034~mm; (2)~a multi-material extrusion process simulator modeling nozzle thermodynamics, non-Newtonian polymer flow, and inter-layer adhesion across five polymers (PLA, PETG, ABS, TPU, Nylon); and (3)~an AI-based non-visual anomaly detection engine combining Isolation Forest screening with LSTM classification in a two-stage pipeline, achieving 94.8\% binary detection accuracy with 3.2~ms inference latency.
+
+The system architecture is positioned within the RAMI~4.0 reference model and integrates Cyber-Physical System (CPS) and Digital Twin concepts. Validation across three benchmark geometries confirmed compliance with all critical requirements. An economic analysis demonstrates a 3--5 year return on investment for medium-volume production. The project contributes to Industry 5.0 goals of human-centric manufacturing, sustainability, and industrial resilience.
+
+\vspace{1cm}
+\noindent\textbf{Keywords:} Robotic Additive Manufacturing, KUKA Industrial Robot, Fused Deposition Modeling, Inverse Kinematics, Anomaly Detection, LSTM, Isolation Forest, Industry 4.0, Industry 5.0, Cyber-Physical Systems, Digital Twin, Multi-Material Extrusion, Polymer 3D Printing.
+
+\newpage
+
+% ============================================================================
+% Table of Contents
+% ============================================================================
+
+\tableofcontents
+\newpage
+
+\listoffigures
+\addcontentsline{toc}{chapter}{List of Figures}
+\newpage
+
+\listoftables
+\addcontentsline{toc}{chapter}{List of Tables}
+\newpage
+
+% ============================================================================
+% Main Content (Arabic page numbering)
+% ============================================================================
+
+\pagenumbering{arabic}
+
+\input{sections/general_introduction.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 1: State of the Art & Literature Review
+% ----------------------------------------------------------------------------
+\chapter{State of the Art \& Literature Review}
+\label{ch:state_of_art}
+\input{sections/introduction.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 2: Needs Analysis & Specifications
+% ----------------------------------------------------------------------------
+\chapter{Needs Analysis \& Specifications}
+\label{ch:needs_analysis}
+\input{sections/methods.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 3: Global Solution Architecture (Industry 4.0)
+% ----------------------------------------------------------------------------
+\chapter{Global Solution Architecture}
+\label{ch:architecture}
+\input{sections/architecture.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 4: Design & Development
+% ----------------------------------------------------------------------------
+\chapter{Design \& Development of the Solution}
+\label{ch:design}
+\input{sections/results.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 5: Validation, Tests & Results
+% ----------------------------------------------------------------------------
+\chapter{Validation, Tests \& Results}
+\label{ch:results}
+\input{sections/results_validation.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 6: Industry 5.0 Impact & Sustainability
+% ----------------------------------------------------------------------------
+\chapter{Industry 5.0 Impact \& Sustainability}
+\label{ch:industry50}
+\input{sections/industry50.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 7: Economic Analysis & Industrial Viability
+% ----------------------------------------------------------------------------
+\chapter{Economic Analysis \& Industrial Viability}
+\label{ch:economics}
+\input{sections/economic_analysis.tex}
+
+% ----------------------------------------------------------------------------
+% Chapter 8: Project Management & Team Organization
+% ----------------------------------------------------------------------------
+\chapter{Project Management \& Team Organization}
+\label{ch:management}
+\input{sections/project_management.tex}
+
+% ----------------------------------------------------------------------------
+% General Conclusion & Future Work (unnumbered, per guided template)
+% ----------------------------------------------------------------------------
+\input{sections/conclusion_new.tex}
+
+% ============================================================================
+% Appendices
+% ============================================================================
+
+\appendix
+\input{appendix/appendixA.tex}
+
+% ============================================================================
+% Bibliography
+% ============================================================================
+
+\newpage
+\printbibliography[title=References]
+
+\end{document}
